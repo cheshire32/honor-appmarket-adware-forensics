@@ -1,0 +1,2 @@
+5c670b3e137d19ffe22fd5074d1d1618439d7b0b8e66a9bd436bc369b7226c24  com.niceteen.games.milliondeal_base.apk
+785c8178479c3278d48de630227e9d29a901c91f3b5befcf9d436028bb67e722  com.niceteen.games.milliondeal_split_config.arm64_v8a.apk
