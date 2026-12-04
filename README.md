@@ -22,7 +22,7 @@ firstInstallTime=2026-12-04 03:41:40
 | `com.niceteen.games.milliondeal_base.apk` | 145 MB | `5c670b3e137d19ffe22fd5074d1d1618439d7b0b8e66a9bd436bc369b7226c24` |
 | `com.niceteen.games.milliondeal_split_config.arm64_v8a.apk` | 38 MB | `785c8178479c3278d48de630227e9d29a901c91f3b5befcf9d436028bb67e722` |
 
-*(Full 182MB split-APK archive password: `infected`)*
+- **Full 182MB Split-APK Sample Archive:** [Download via Google Drive]([https://drive.google.com/file/d/1zrDjgG7Ahh1mT65l3LwCVXI2hVvpe3p2/view?usp=drive_link]) (Archive Password: `infected`)
 
 ## 4. Reverse-Engineering & Infrastructure IOCs
 - **True Developer Entity:** VGames Studio (`vgamestd.com`), operating under an alias package name (`com.niceteen.games.milliondeal`).
